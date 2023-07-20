@@ -1,4 +1,4 @@
-name: Build DeeoOps provisioning image
+name: Build DeepOps provisioning image
 on:
   workflow_dispatch:
   push:
