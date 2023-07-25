@@ -1,4 +1,4 @@
-name: Build Cuda Default image
+name: Build Cuda+Miniconda3 image
 on:
   workflow_dispatch:
   push:
