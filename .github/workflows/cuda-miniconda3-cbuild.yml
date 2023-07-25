@@ -9,7 +9,7 @@ on:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: bouncmpe/cuda-miniconda3
-  VERSION: master
+  VERSION: latest
 
 jobs:
   build-and-push-image:
