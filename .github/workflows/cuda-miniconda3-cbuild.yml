@@ -37,6 +37,5 @@ jobs:
             VERSION=${{ env.VERSION }}
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ env.VERSION }}
           push: true
-          file: Dockerfile
           cache-from: type=gha
           cache-to: type=gha,mode=max
