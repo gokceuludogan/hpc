@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - containers/deepops.dockerfile
+      - containers/deepops/Dockerfile
       - .github/workflows/deepops-cbuild.yml # Self-trigger
 
 env:
@@ -32,11 +32,10 @@ jobs:
       - name: Build and push image
         uses: docker/build-push-action@v4
         with:
-          context: .
+          context: containers/deepops
           build-args: |
             VERSION=${{ env.VERSION }}
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ env.VERSION }}
           push: true
-          file: containers/deepops.dockerfile
           cache-from: type=gha
           cache-to: type=gha,mode=max
