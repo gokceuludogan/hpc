@@ -1,6 +1,8 @@
 name: Run Ansible playbook
 on:
   workflow_dispatch:
+  schedule:
+    cron: 20 1 * * *
   push:
     paths:
       - ansible/inventories/prod1/group_vars/users.yml
