@@ -1,0 +1,19 @@
+[all]
+ultramarine ansible_host=79.123.177.160
+
+[users]
+ultramarine
+
+[slurm-master]
+ultramarine
+
+[slurm-node]
+ultramarine
+
+# Single group for the whole cluster
+[slurm-cluster:children]
+slurm-master
+slurm-node
+
+[all:vars]
+ansible_user=bouncmpe

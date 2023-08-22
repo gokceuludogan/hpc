@@ -1,0 +1,127 @@
+automated_config_home_enable_quotas: true
+automated_config_home_mount_device: UUID="4e724a0e-1447-415b-a745-ce89a1c0874c"
+automated_config_home_mount_point: /users
+automated_config_home_directory: /users
+automated_config_home_mount_options: "defaults,nofail,discard,usrquota,grpquota"
+
+automated_config_groups:
+  - "sudo"
+  - "graduate"
+  - "senior"
+  - "colors"
+  - "netlab"
+  - "bounllm"
+  - "bounverif"
+  - "lifelu"
+  - "slurm_admin"
+
+automated_config_users:
+  - name: dogan.ulus
+    groups: ["sudo", "bounverif"]
+    ssh_import_id:
+      - gh:doganulus
+    sudoers:
+      nopassword: true
+    disk_quota_gb: 80
+
+  - name: suzan.uskudarli
+    groups: ["sudo", "bounverif"]
+    ssh_import_id:
+      - gh:uskudarli
+    disk_quota_gb: 80
+
+  - name: atay.ozgovde
+    groups: ["sudo", "bounverif"]
+    ssh_import_id:
+      - gh:at-ay
+    disk_quota_gb: 80
+
+  - name: murat.ozyurt
+    groups: ["sudo"]
+    ssh_import_id:
+      - gh:muratozyurt
+    disk_quota_gb: 80
+
+  - name: furkan.akkurt
+    groups: ["graduate", "slurm_admin", "bounllm"]
+    ssh_import_id:
+      - gh:furkanakkurt1335
+    sudoers:
+      commands:
+        - /usr/local/bin/scontrol
+    disk_quota_gb: 80
+
+  - name: doruk.tiktiklar
+    groups: ["graduate", "slurm_admin", "bounverif"]
+    ssh_import_id:
+      - gh:doruktiktiklar
+    sudoers:
+      commands:
+        - /usr/local/bin/scontrol
+    disk_quota_gb: 80
+
+  - name: gokce.uludogan
+    groups: ["graduate", "bounllm", "lifelu"]
+    ssh_import_id:
+      - gh:gokceuludogan
+    disk_quota_gb: 80
+
+  - name: goktug.ocal
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:goktugocal
+    disk_quota_gb: 80
+
+  - name: guray.baydur
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:guraybaydur
+    disk_quota_gb: 80
+
+  - name: ulas.dedeoglu
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:uodedeoglu
+    disk_quota_gb: 80
+
+  - name: ali.acar
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:brrrak
+    disk_quota_gb: 80
+
+  - name: can.bicici
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:ufukcbicici
+    disk_quota_gb: 80
+
+  - name: alper.ahmetoglu
+    groups: ["graduate", "colors"]
+    ssh_import_id:
+      - gh:alper111
+    disk_quota_gb: 80
+
+  - name: zeynep.yirmibesoglu
+    groups: ["graduate", "bounllm"]
+    ssh_import_id:
+      - gh:zeynepyirmibes
+    disk_quota_gb: 80
+
+  - name: onur.gungor
+    groups: ["bounllm"]
+    ssh_import_id:
+      - gh:onurgu
+    disk_quota_gb: 80
+
+  - name: yigit.yildirim
+    groups: ["colors"]
+    ssh_import_id:
+      - gh:yildirimyigit
+    disk_quota_gb: 80
+
+  - name: sena.mumcu
+    groups: []
+    ssh_import_id:
+      - gh:mumcusena
+    disk_quota_gb: 80

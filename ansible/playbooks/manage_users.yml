@@ -1,0 +1,31 @@
+---
+- name: Manage users
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Manage compute users
+      ansible.builtin.include_role:
+        name: bouncmpe.automated.manage_users
+
+    - name: Manage compute user quotas
+      ansible.builtin.include_role:
+        name: bouncmpe.automated.manage_quotas
+
+    - name: Create local users
+      ansible.builtin.lineinfile:
+        path: /etc/localusers
+        line: "{{ user.name }}"
+        state: present
+      loop: "{{ automated_config_users }}"
+      loop_control:
+        loop_var: user
+            
+    - name: Create local users (backup)
+      ansible.builtin.lineinfile:
+        path: /etc/slurm/localusers.backup
+        line: "{{ user.name }}"
+        state: present
+      loop: "{{ automated_config_users }}"
+      loop_control:
+        loop_var: user
