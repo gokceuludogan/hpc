@@ -1,4 +1,4 @@
-name: Run ansible playbook
+name: Run Ansible playbook
 on:
   workflow_dispatch:
   push:
