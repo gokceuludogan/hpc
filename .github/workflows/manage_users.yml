@@ -1,0 +1,24 @@
+name: Run ansible playbook
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ansible/inventories/prod1/group_vars/users.yml
+      - .github/workflows/manage_users.yml # Self-trigger
+
+jobs:
+  run-ansible-playbook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+      - name: Run Ansible playbook
+        uses: dawidd6/action-ansible-playbook@v2
+        with:
+          playbook: ansible/playbooks/manage_users.yml
+          requirements: ansible/requirements.yml
+          key: ${{ secrets.BOUNCMPE_ULTRAMARINE_ANSIBLE_SSH_PRIVATE_KEY }}
+          options: |
+            --user ansible
+            --inventory ansible/inventories/prod1/inventory
+            --limit users
