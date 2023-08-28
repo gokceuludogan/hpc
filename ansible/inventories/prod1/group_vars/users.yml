@@ -125,3 +125,9 @@ automated_config_users:
     ssh_import_id:
       - gh:mumcusena
     disk_quota_gb: 80
+    
+  - name: mehmet.ozer1
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:sencer4898
+    disk_quota_gb: 80
