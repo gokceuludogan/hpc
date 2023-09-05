@@ -115,7 +115,7 @@ automated_config_users:
     disk_quota_gb: 80
 
   - name: yigit.yildirim
-    groups: ["colors"]
+    groups: ["graduate", "colors"]
     ssh_import_id:
       - gh:yildirimyigit
     disk_quota_gb: 80
@@ -136,4 +136,10 @@ automated_config_users:
     groups: ["graduate"]
     ssh_import_id:
       - gh:canergolbasi
+    disk_quota_gb: 80
+
+  - name: timoteos.ozcelik
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:ozctimoti
     disk_quota_gb: 80
