@@ -25,13 +25,13 @@ automated_config_users:
     disk_quota_gb: 80
 
   - name: suzan.uskudarli
-    groups: ["sudo", "bounverif"]
+    groups: ["sudo", "faculty"]
     ssh_import_id:
       - gh:uskudarli
     disk_quota_gb: 80
 
   - name: atay.ozgovde
-    groups: ["sudo", "bounverif"]
+    groups: ["sudo", "faculty"]
     ssh_import_id:
       - gh:at-ay
     disk_quota_gb: 80
@@ -142,4 +142,16 @@ automated_config_users:
     groups: ["graduate"]
     ssh_import_id:
       - gh:ozctimoti
+    disk_quota_gb: 80
+
+  - name: merve.unlu1
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:mmerveunlu
+    disk_quota_gb: 80
+
+  - name: berk.gokberk
+    groups: ["faculty"]
+    ssh_import_id:
+      - gh:vanderberk
     disk_quota_gb: 80
