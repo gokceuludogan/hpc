@@ -6,6 +6,7 @@ automated_config_home_mount_options: "defaults,nofail,discard,usrquota,grpquota"
 
 automated_config_groups:
   - "sudo"
+  - "faculty"
   - "graduate"
   - "senior"
   - "colors"
@@ -17,7 +18,7 @@ automated_config_groups:
 
 automated_config_users:
   - name: dogan.ulus
-    groups: ["sudo", "bounverif"]
+    groups: ["sudo", "faculty", "bounverif"]
     ssh_import_id:
       - gh:doganulus
     sudoers:
