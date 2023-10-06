@@ -162,4 +162,9 @@ automated_config_users:
     ssh_import_id:
       - gh:emreeyukseel
     disk_quota_gb: 80
-  
+
+  - name: binnur.gorer
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:binnurr
+    disk_quota_gb: 80
