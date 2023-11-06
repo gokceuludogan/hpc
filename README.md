@@ -9,8 +9,9 @@ To access the HPC server on the CMPE network, you must be either on the universi
 ```
 ssh <your_boun_username>@79.123.177.160
 ```
+Access to the server is granted if your machine's SSH key matches the one stored on the server.
 
-For remote access, please follow the documents for the University's [VPN service](). After successfully establishing a connection to the VPN, you will be able to access the server using the `ssh` command above.
+For remote access, please follow the documents for the University's [VPN service](https://bilgiislem.bogazici.edu.tr/tr/ogrenciler-icin-vpn-hizmeti). After successfully establishing a connection to the VPN, you will be able to access the server using the `ssh` command above. 
 
 ## Quickstart 
 
