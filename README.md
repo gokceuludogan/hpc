@@ -2,9 +2,19 @@
 
 These repository contains example container images and slurm scripts. First time users, please check the Quickstart section. This does not aim to be comprensive but makes you submit your first job. Then you need to customize your environment and your computing tasks.
 
+## Access
+
+To access the HPC server on the CMPE network, you must be either on the university (eduroam) network or the CMPE network. Then, you can use the following `ssh` command to access the server:
+
+```
+ssh <your_boun_username>@79.123.177.160
+```
+
+For remote access, please follow the documents for the University's [VPN service](). After successfully establishing a connection to the VPN, you will be able to access the server using the `ssh` command above.
+
 ## Quickstart 
 
-Once you gain access to the server, you can start using the Slurm resource manager to submit and manage jobs on the cluster. Slurm provides several commands that you will find useful in the job submission and monitoring process. When working with Slurm, you will frequently utilize various commands, including `sbatch`, `srun`, `squeue`, and `sinfo`, as part of your regular tasks. 
+Once you connect to the server, you can start using the Slurm resource manager to submit and manage jobs on the cluster. Slurm provides several commands that you will find useful in the job submission and monitoring process. When working with Slurm, you will frequently utilize various commands, including `sbatch`, `srun`, `squeue`, and `sinfo`, as part of your regular tasks. 
 
 ### Prepare an example Slurm script
 
