@@ -186,3 +186,16 @@ automated_config_users:
     ssh_import_id:
       - gh:HarunErgen
     disk_quota_gb: 80
+
+  - name: berk.erdem2
+    groups: []
+    ssh_import_id:
+      - gh:dberkerdem
+    disk_quota_gb: 80
+
+  - name: merve.kantarci
+    groups: []
+    ssh_import_id:
+      - gh:mervekantarci
+    disk_quota_gb: 80
+  
