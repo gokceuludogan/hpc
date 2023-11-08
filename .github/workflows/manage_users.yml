@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
   #schedule:
   # - cron: '20 1 * * *' # Every day at 01:20 UTC
-  push:
-    paths:
-      - ansible/inventories/prod1/group_vars/users.yml
-      - .github/workflows/manage_users.yml # Self-trigger
+  # push:
+  #   paths:
+  #     - ansible/inventories/prod1/group_vars/users.yml
+  #     - .github/workflows/manage_users.yml # Self-trigger
 
 jobs:
   run-ansible-playbook:
