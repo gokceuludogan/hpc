@@ -143,7 +143,7 @@ automated_config_users:
     groups: ["graduate"]
     ssh_import_id:
       - gh:ozctimoti
-    disk_quota_gb: 80
+    disk_quota_gb: 200
 
   - name: merve.unlu1
     groups: ["graduate"]
