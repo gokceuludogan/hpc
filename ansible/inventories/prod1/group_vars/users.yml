@@ -204,3 +204,9 @@ automated_config_users:
     ssh_import_id:
       - gh:misakagaming
     disk_quota_gb: 80
+    
+  - name: tugrul.karabulut
+    groups: []
+    ssh_import_id:
+      - gh:tugrulhkarabulut
+    disk_quota_gb: 80
