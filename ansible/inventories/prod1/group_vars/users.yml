@@ -210,3 +210,15 @@ automated_config_users:
     ssh_import_id:
       - gh:tugrulhkarabulut
     disk_quota_gb: 80
+
+  - name: mustafa.turgut
+    groups: []
+    ssh_import_id:
+      - gh:mberkturgut
+    disk_quota_gb: 80
+
+  - name: okan.asik
+    groups: []
+    ssh_import_id:
+      - gh:okanasik
+    disk_quota_gb: 80
