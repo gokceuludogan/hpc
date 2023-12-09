@@ -228,3 +228,9 @@ automated_config_users:
     ssh_import_id:
       - gh:noeldar
     disk_quota_gb: 80
+
+  - name: gokhan.yildirim
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:gkhn-yldrm
+    disk_quota_gb: 80
