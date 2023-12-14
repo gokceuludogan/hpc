@@ -240,3 +240,9 @@ automated_config_users:
     ssh_import_id:
       - gh:UnalDeniz
     disk_quota_gb: 80
+
+  - name: burakcan.koban
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:cankobanz
+    disk_quota_gb: 80
