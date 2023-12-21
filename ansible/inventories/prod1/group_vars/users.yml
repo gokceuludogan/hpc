@@ -246,3 +246,9 @@ automated_config_users:
     ssh_import_id:
       - gh:cankobanz
     disk_quota_gb: 80
+
+  - name: emrah.budur
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:e-budur
+    disk_quota_gb: 80
