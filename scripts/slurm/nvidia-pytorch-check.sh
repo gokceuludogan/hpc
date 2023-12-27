@@ -4,4 +4,4 @@
 #SBATCH --cpus-per-gpu=8
 #SBATCH --mem-per-gpu=40G
 
-python -c 'import torch; print(torch.cuda.is_available())'
+python -c 'import torch; print(torch.__version__); print(torch.cuda.is_available())'
