@@ -20,7 +20,7 @@
       loop: "{{ automated_config_users }}"
       loop_control:
         loop_var: user
-            
+
     - name: Create local users (backup)
       ansible.builtin.lineinfile:
         path: /etc/slurm/localusers.backup
