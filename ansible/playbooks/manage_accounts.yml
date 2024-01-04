@@ -1,0 +1,28 @@
+---
+- name: Manage Slurm accounts
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Create Slurm accounts
+      ansible.builtin.command:
+        cmd: >-
+          sacctmgr -i create user {{ user.name }}
+          account=compute-account
+          adminlevel=None
+      register: create_user_result
+      failed_when: "create_user_result.rc != 0 and 'Nothing new added' not in create_user_result.stdout"
+      changed_when: "'Nothing new added' not in create_user_result.stdout"
+      loop: "{{ automated_config_users }}"
+      loop_control:
+        loop_var: user
+
+    - name: Modify Slurm account variables
+      ansible.builtin.command: 
+        cmd: >-
+          sacctmgr -i modify user {{ user.name }} account=compute-account set
+          fairshare={{ user.slurm.account_fairshare | default(1) }}
+      register: modify_user_result
+      loop: "{{ automated_config_users }}"
+      loop_control:
+        loop_var: user
