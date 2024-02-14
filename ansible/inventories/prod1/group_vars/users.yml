@@ -270,3 +270,9 @@ automated_config_users:
     ssh_import_id:
       - gh:karahan-sahin
     disk_quota_gb: 80
+
+  - name: huseyin.temiz
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:huseyintemiz
+    disk_quota_gb: 80
