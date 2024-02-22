@@ -276,3 +276,9 @@ automated_config_users:
     ssh_import_id:
       - gh:huseyintemiz
     disk_quota_gb: 80
+
+  - name: musa.ihtiyar
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:38programmer61
+    disk_quota_gb: 80
