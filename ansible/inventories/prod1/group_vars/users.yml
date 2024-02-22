@@ -282,3 +282,15 @@ automated_config_users:
     ssh_import_id:
       - gh:38programmer61
     disk_quota_gb: 80
+    
+  - name: hatice.erk
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:haticerk
+    disk_quota_gb: 80
+    
+  - name: cahid.oz
+    groups: []
+    ssh_import_id:
+      - gh:CahidArda
+    disk_quota_gb: 80
