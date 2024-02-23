@@ -294,3 +294,9 @@ automated_config_users:
     ssh_import_id:
       - gh:CahidArda
     disk_quota_gb: 80
+
+  - name: karahan.saritas
+    groups: []
+    ssh_import_id:
+      - gh:KarahanS
+    disk_quota_gb: 80
