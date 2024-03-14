@@ -95,7 +95,7 @@ automated_config_users:
     groups: ["graduate"]
     ssh_import_id:
       - gh:ufukcbicici
-    disk_quota_gb: 80
+    disk_quota_gb: 200
 
   - name: alper.ahmetoglu
     groups: ["graduate", "colors"]
