@@ -15,6 +15,7 @@ automated_config_groups:
   - "bounverif"
   - "lifelu"
   - "slurm_admin"
+  - "dataset"
 
 automated_config_users:
   - name: dogan.ulus
@@ -92,7 +93,7 @@ automated_config_users:
     disk_quota_gb: 80
 
   - name: can.bicici
-    groups: ["graduate"]
+    groups: ["graduate", "dataset"]
     ssh_import_id:
       - gh:ufukcbicici
     disk_quota_gb: 200
