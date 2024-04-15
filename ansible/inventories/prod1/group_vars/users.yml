@@ -331,4 +331,21 @@ automated_config_users:
     ssh_import_id:
       - gh:onurporsuk
     disk_quota_gb: 80
-  
+
+  - name: oguz.arslan1
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:Boysle
+    disk_quota_gb: 80
+
+  - name: furkan.keskin
+    groups: []
+    ssh_import_id:
+      - gh:kostanya
+    disk_quota_gb: 80
+
+  - name: mustafa.topal
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:Holmeister73
+    disk_quota_gb: 80
