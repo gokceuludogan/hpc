@@ -349,3 +349,15 @@ automated_config_users:
     ssh_import_id:
       - gh:Holmeister73
     disk_quota_gb: 80
+
+  - name: gozde.aslantas
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:gozdeaslantas
+    disk_quota_gb: 80
+
+  - name: fatma.onal
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:rumeysaonal
+    disk_quota_gb: 80
