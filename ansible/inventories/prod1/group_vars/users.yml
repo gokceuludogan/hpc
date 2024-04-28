@@ -361,3 +361,9 @@ automated_config_users:
     ssh_import_id:
       - gh:rumeysaonal
     disk_quota_gb: 80
+    
+  - name: yunus.altug
+    groups: []
+    ssh_import_id:
+      - gh:yunusemrealtug
+    disk_quota_gb: 80
