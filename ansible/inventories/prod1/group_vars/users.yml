@@ -397,3 +397,9 @@ automated_config_users:
     ssh_import_id:
       - gh:ecada
     disk_quota_gb: 80
+
+  - name: ali.karakoc
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:akarakoc
+    disk_quota_gb: 80
