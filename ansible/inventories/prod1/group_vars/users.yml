@@ -403,3 +403,9 @@ automated_config_users:
     ssh_import_id:
       - gh:akarakoc
     disk_quota_gb: 80
+    
+  - name: ali.sonmez1
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:sonwezali
+    disk_quota_gb: 80
