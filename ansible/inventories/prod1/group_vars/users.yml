@@ -416,3 +416,9 @@ automated_config_users:
       - gh:Meminseeker
     disk_quota_gb: 80
   
+  - name: burak.suyunu
+    groups: ["graduate", "lifelu"]
+    ssh_import_id:
+      - gh:suyunu
+    disk_quota_gb: 80
+  
