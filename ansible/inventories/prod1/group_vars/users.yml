@@ -427,3 +427,9 @@ automated_config_users:
     ssh_import_id:
       - gh:ogulcanozdemir
     disk_quota_gb: 80
+    
+  - name: furkan.ozdemir1
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:ozdemirfurkan
+    disk_quota_gb: 80
