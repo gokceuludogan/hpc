@@ -433,3 +433,15 @@ automated_config_users:
     ssh_import_id:
       - gh:ozdemirfurkan
     disk_quota_gb: 80
+
+  - name: asli.gok
+    groups: []
+    ssh_import_id:
+      - gh:asligook
+    disk_quota_gb: 80
+
+  - name: nazlican.aka
+    groups: []
+    ssh_import_id:
+      - gh:NazlicanAka
+    disk_quota_gb: 80
