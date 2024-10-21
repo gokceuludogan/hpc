@@ -451,3 +451,9 @@ automated_config_users:
     ssh_import_id:
       - gh:alpbintug
     disk_quota_gb: 80
+
+  - name: hasan.seker
+    groups: []
+    ssh_import_id:
+      - gh:hks1444
+    disk_quota_gb: 80
