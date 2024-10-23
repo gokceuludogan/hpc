@@ -457,3 +457,15 @@ automated_config_users:
     ssh_import_id:
       - gh:hks1444
     disk_quota_gb: 80
+    
+  - name: kutay.eroglu
+    groups: []
+    ssh_import_id:
+      - gh:kutayeroglu
+    disk_quota_gb: 80
+
+  - name: aras.tasci
+    groups: []
+    ssh_import_id:
+      - gh:arastasci
+    disk_quota_gb: 80
