@@ -447,7 +447,7 @@ automated_config_users:
     disk_quota_gb: 80
     
   - name: alp.uzun
-    groups: []
+    groups: ["graduate"]
     ssh_import_id:
       - gh:alpbintug
     disk_quota_gb: 80
@@ -465,7 +465,7 @@ automated_config_users:
     disk_quota_gb: 80
 
   - name: aras.tasci
-    groups: []
+    groups: ["graduate"]
     ssh_import_id:
       - gh:arastasci
     disk_quota_gb: 80
@@ -486,4 +486,10 @@ automated_config_users:
     groups: []
     ssh_import_id:
       - gh:onatbitirgen
+    disk_quota_gb: 80
+
+- name: arda.arslan
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:ArslanArdavic
     disk_quota_gb: 80
