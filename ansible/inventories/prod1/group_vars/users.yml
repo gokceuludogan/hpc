@@ -488,7 +488,7 @@ automated_config_users:
       - gh:onatbitirgen
     disk_quota_gb: 80
 
-- name: arda.arslan
+  - name: arda.arslan
     groups: ["graduate"]
     ssh_import_id:
       - gh:ArslanArdavic
