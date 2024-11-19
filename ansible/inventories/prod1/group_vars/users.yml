@@ -505,3 +505,16 @@ automated_config_users:
     ssh_import_id:
       - gh:muratbuldu
     disk_quota_gb: 80
+
+  - name: onur.ozcibik
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:OnurSefa
+    disk_quota_gb: 80
+  
+  - name: kutay.eroglu
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:kutayeroglu
+    disk_quota_gb: 80
+  
