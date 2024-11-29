@@ -435,13 +435,13 @@ automated_config_users:
     disk_quota_gb: 80
 
   - name: asli.gok
-    groups: []
+    groups: ["lifelu"]
     ssh_import_id:
       - gh:asligook
     disk_quota_gb: 80
 
   - name: nazlican.aka
-    groups: []
+    groups: ["lifelu"]
     ssh_import_id:
       - gh:NazlicanAka
     disk_quota_gb: 80
@@ -517,4 +517,21 @@ automated_config_users:
     ssh_import_id:
       - gh:kutayeroglu
     disk_quota_gb: 80
-  
+
+  - name: ahmet.gamsiz
+    groups: []
+    ssh_import_id:
+      - gh:ahmetfirat23
+    disk_quota_gb: 80
+
+  - name: deniz.akkoc
+    groups: []
+    ssh_import_id:
+      - gh:DenizBilgeAkkoc
+    disk_quota_gb: 80
+
+  - name: soner.kuyar
+    groups: []
+    ssh_import_id:
+      - gh:sonerkuyar
+    disk_quota_gb: 80
