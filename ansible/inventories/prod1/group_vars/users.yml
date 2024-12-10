@@ -450,7 +450,7 @@ automated_config_users:
     groups: ["graduate"]
     ssh_import_id:
       - gh:alpbintug
-    disk_quota_gb: 80
+    disk_quota_gb: 200
 
   - name: hasan.seker
     groups: []
@@ -535,3 +535,10 @@ automated_config_users:
     ssh_import_id:
       - gh:sonerkuyar
     disk_quota_gb: 80
+
+  - name: hanaa.zaqout
+    groups: []
+    ssh_import_id:
+      - gh:hanazaq
+    disk_quota_gb: 80
+
