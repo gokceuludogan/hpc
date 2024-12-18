@@ -547,4 +547,16 @@ automated_config_users:
     ssh_import_id:
       - gh:MrKosif
     disk_quota_gb: 80
-  
+
+  - name: enes.arslan1
+    groups: []
+    ssh_import_id:
+      - gh:enfurars
+    disk_quota_gb: 80
+
+  - name: anil.kose
+    groups: []
+    ssh_import_id:
+      - gh:anilanlar
+    disk_quota_gb: 80
+    
