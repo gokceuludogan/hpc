@@ -571,3 +571,15 @@ automated_config_users:
     ssh_import_id:
       - gh:AnilBuyukkardesler
     disk_quota_gb: 80
+
+  - name: ozgur.demir
+    groups: []
+    ssh_import_id:
+      - gh:odenizddd
+    disk_quota_gb: 80
+
+  - name: mahmut.mert
+    groups: []
+    ssh_import_id:
+      - gh:mahmutbugramert
+    disk_quota_gb: 80
