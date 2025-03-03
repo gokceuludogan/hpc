@@ -583,3 +583,9 @@ automated_config_users:
     ssh_import_id:
       - gh:mahmutbugramert
     disk_quota_gb: 80
+    
+  - name: tarik.ozden
+    groups: []
+    ssh_import_id:
+      - gh:ozdentarikcan
+    disk_quota_gb: 80
