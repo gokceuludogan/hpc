@@ -589,3 +589,15 @@ automated_config_users:
     ssh_import_id:
       - gh:ozdentarikcan
     disk_quota_gb: 80
+
+  - name: eren.kotar
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:erenkotar
+    disk_quota_gb: 80
+
+  - name: emre.kilic
+    groups: []
+    ssh_import_id:
+      - gh:tenacke
+    disk_quota_gb: 80
