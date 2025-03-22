@@ -607,3 +607,15 @@ automated_config_users:
     ssh_import_id:
       - gh:kristinatrajkovski
     disk_quota_gb: 80
+
+  - name: ceyhun.sonyurek
+    groups: []
+    ssh_import_id:
+      - gh:ceyhunsonyurek
+    disk_quota_gb: 80
+
+  - name: bilge.guneyli
+    groups: []
+    ssh_import_id:
+      - gh:kaanguneyli
+    disk_quota_gb: 80
