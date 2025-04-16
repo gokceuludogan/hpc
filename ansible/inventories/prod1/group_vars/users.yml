@@ -619,3 +619,10 @@ automated_config_users:
     ssh_import_id:
       - gh:kaanguneyli
     disk_quota_gb: 80
+
+  - name: mehmet.baysan
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:selmanbaysan
+    disk_quota_gb: 80
+
