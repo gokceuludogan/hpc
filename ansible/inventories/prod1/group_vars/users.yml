@@ -626,3 +626,14 @@ automated_config_users:
       - gh:selmanbaysan
     disk_quota_gb: 80
 
+  - name: damla.senturk
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:dasenturk
+    disk_quota_gb: 80
+
+  - name: ahmet.serova
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:serovay
+    disk_quota_gb: 80
