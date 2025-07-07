@@ -643,3 +643,9 @@ automated_config_users:
     ssh_import_id:
       - gh:deniz6221
     disk_quota_gb: 80
+
+  - name: efekan.kavalci
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:efekankavalci
+    disk_quota_gb: 80
