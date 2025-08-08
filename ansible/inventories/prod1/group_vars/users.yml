@@ -651,7 +651,25 @@ automated_config_users:
     disk_quota_gb: 80
     
   - name: amirreza.sattarzadeh
-    groups: ["graduate"]
+    groups: ["graduate", "lifelu"]
     ssh_import_id:
       - gh:amirreza-stz
+    disk_quota_gb: 80
+
+    - name: omer.mart
+    groups: ["lifelu"]
+    ssh_import_id:
+      - gh:ozanmart
+    disk_quota_gb: 80
+
+  - name: berk.sel
+    groups: ["lifelu"]
+    ssh_import_id:
+      - gh:selbrk
+    disk_quota_gb: 80
+
+  - name: omer.ornek
+    groups: ["lifelu"]
+    ssh_import_id:
+      - gh:omer-ornek
     disk_quota_gb: 80
