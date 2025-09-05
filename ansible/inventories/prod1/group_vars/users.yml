@@ -462,7 +462,7 @@ automated_config_users:
     groups: []
     ssh_import_id:
       - gh:kutayeroglu
-    disk_quota_gb: 80
+    disk_quota_gb: 200
 
   - name: aras.tasci
     groups: ["graduate"]
