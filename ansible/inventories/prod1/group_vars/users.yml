@@ -47,7 +47,7 @@ automated_config_users:
   - name: furkan.akkurt
     groups: ["graduate", "slurm_admin", "bounllm"]
     ssh_import_id:
-      - gh:furkanakkurt1335
+      - gh:furkan7258
     sudoers:
       commands:
         - /usr/local/bin/scontrol
