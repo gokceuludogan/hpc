@@ -690,4 +690,4 @@ automated_config_users:
     groups: [""]
     ssh_import_id:
       - gh:yunuskaydin
-    disk_quota_gb: 80
+    disk_quota_gb: 200
