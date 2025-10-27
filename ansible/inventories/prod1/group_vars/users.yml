@@ -691,3 +691,9 @@ automated_config_users:
     ssh_import_id:
       - gh:yunuskaydin
     disk_quota_gb: 200
+
+  - name: efe.karakoca
+    groups: [""]
+    ssh_import_id:
+      - gh:Efe6402
+    disk_quota_gb: 80
