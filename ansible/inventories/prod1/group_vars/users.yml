@@ -704,3 +704,14 @@ automated_config_users:
       - gh:atakemin
     disk_quota_gb: 80
 
+  - name: arda.demir
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:Ardameliksah
+    disk_quota_gb: 80
+
+  - name: aylin.aydin
+    groups: ["graduate"]
+    ssh_import_id:
+      - gh:aylinaydincs
+    disk_quota_gb: 80
