@@ -11,6 +11,9 @@ ssh <your_boun_username>@79.123.177.160
 ```
 
 Access to the server is granted if one of your machine's SSH keys matches the one stored on the server.
+After adding your local SSH key in [GitHub settings](https://github.com/settings/keys), you should wait till the next day for the syncing between GitHub and the server to take place.
+After midnight, you can access the server. 
+Note: Generate an SSH key, if you don't have any, by the command `ssh-keygen` in your terminal and store it in your GitHub account.
 
 For remote access, please follow the documentation of the university's [VPN service](https://bilgiislem.bogazici.edu.tr/tr/ogrenciler-icin-vpn-hizmeti). After successfully establishing a connection to the VPN, you will be able to access the server using the `ssh` command above. 
 
@@ -62,6 +65,8 @@ However, if you want to block and wait for the job to complete before the Slurm 
 ## Build your own environment and container 
 
 You can use the example in this repository to build your own customized container file and workflow using GitHub Actions ([image](./containers/cuda-python3/Dockerfile),[workflow](.github/workflows/cuda-python3-cbuild.yml)). This workflow uses GitHub Container Registry (`ghcr.io`), and it would be more convenient if you have a large image and low upload speeds when pushing your image to a registry. Please follow the [Dockerfile format](https://docs.docker.com/reference/dockerfile/) and [GHA documentation](https://docs.github.com/en/actions) when writing your contaier images.
+
+You can use [this link](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) to have your own containers in the GitHub Container registry.
 
 If you do not need a fully custom container, please use the most complete container image for your work rather than downloading large packages in the script. If you are to use PyTorch, Nvidia (and others) has version-controlled container images. 
 
